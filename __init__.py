@@ -167,7 +167,7 @@ class ZUSI_OT_set_images_to_raw(bpy.types.Operator):
 
 
 class ZUSI_PT_studio_lighting(bpy.types.Panel):
-    bl_label = "Zusi Studio Lighting"
+    bl_label = "Zusi-Lichtberechnung"
     bl_idname = "ZUSI_PT_studio_lighting"
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"
