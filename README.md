@@ -1,7 +1,7 @@
 # Zusi-Lichtberechnung
 
 Dieses Add-on stimmt die Beleuchtung des Blender-3D-Viewports auf die Lichtwerte ab, die Zusi verwendet.
-Ziel ist, dass Modelle so gerendert werden wie später im 3D-Editor oder Simulator.
+Ziel ist, dass Modelle so dargestellt werden wie später im 3D-Editor oder Simulator.
 
 Gedacht ist es für die Verwendung in der "Solid"-Ansicht (Umschalten mittels Taste "Z") mit der Einstellung "Color: Texture" (Umschalten im Dropdown "Viewport Shading" rechts oben in der 3D-Ansicht).
 
